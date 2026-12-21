@@ -4,7 +4,9 @@
 
 做一个 Pocket NFT Market Tracker 的 google sheet来进行追踪 
 
-### 12-21 初始功能如下
+## 12-21 初始功能如下
+
+[Pocket Market Tracker](GoogleSheetAppScript.sg)
 
 ### 1. 自动数据采集
 
